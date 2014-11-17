@@ -1,6 +1,3 @@
-Advanced Usage
---------------------------------
-
 ### Options
 
 If you would like to customize your prompt, you can pass options when you call `.create`.
