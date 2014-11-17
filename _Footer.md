@@ -1,0 +1,1 @@
+![The Kompanee](https://www.dropbox.com/s/lh0bwdrxuennyzb/kompanee-text-black-with-copyright.png?dl=1)
