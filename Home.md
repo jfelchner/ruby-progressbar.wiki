@@ -2,6 +2,52 @@ ruby-progressbar
 ================================
 ruby-progressbar is the ultimate text progress bar library for ruby! 
 
+Supported Rubies
+--------------------------------
+* MRI Ruby 1.8.7
+* MRI Ruby 1.9.2
+* MRI Ruby 1.9.3
+* MRI Ruby 2.0
+* MRI Ruby 2.1
+* JRuby (in 1.8 compat mode)
+* JRuby (in 1.9 compat mode)
+
+It's Better Than The Other 186,312 Progress Bar Libraries Because...
+--------------------------------
+* Full test suite [![Code Climate](https://codeclimate.com/github/jfelchner/ruby-progressbar/coverage.png)](https://codeclimate.com/github/jfelchner/ruby-progressbar)
+* _**ZERO**_ dependencies
+* Used by tons of other open source projects (which means we find out about bugs quickly)
+* It's pretty [freakin' sweet](https://www.youtube.com/watch?v=On3IoVhf_GM)
+* We have a road map of new features to make it even better
+* And most importantly... our awesome [contributors](#contributors)
+
+Installation
+--------------------------------
+
+First:
+
+```ruby
+gem install ruby-progressbar
+```
+
+Then in your script:
+
+```ruby
+require 'ruby-progressbar'
+```
+
+or in your Gemfile
+
+```ruby
+gem 'ruby-progressbar'
+```
+
+or from IRB
+
+```ruby
+irb -r 'ruby-progressbar'
+```
+
 Credits
 --------------------------------
 
