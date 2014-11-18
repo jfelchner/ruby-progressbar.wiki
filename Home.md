@@ -6,8 +6,6 @@ Don't miss out on what all the kids are talking about!  If you want everyone to 
 
 &nbsp;
 
-&nbsp;
-
 It's Better Than The Other 186,312 Progress Bar Libraries Because...
 --------------------------------
 * Full test suite [![Code Climate](https://codeclimate.com/github/jfelchner/ruby-progressbar/coverage.png)](https://codeclimate.com/github/jfelchner/ruby-progressbar)
