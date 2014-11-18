@@ -9,7 +9,7 @@ It's Better Than The Other 186,312 Progress Bar Libraries Because...
 * Used by tons of other open source projects (which means we find out about bugs quickly)
 * It's pretty [freakin' sweet](https://www.youtube.com/watch?v=On3IoVhf_GM)
 * We have a road map of new features to make it even better
-* And most importantly... our awesome [contributors](#contributors)
+* And most importantly... our awesome [contributors](https://github.com/jfelchner/ruby-progressbar/graphs/contributors)
 
 Credits
 --------------------------------
