@@ -13,6 +13,7 @@
   1. [Logging](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#logging)
   1. [Formatting](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#formatting)
     1. [Example](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#example)
+    1. [PAC-MAN]
     1. [Overriding the Length](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#overriding-the-length)
     1. [Realtime Customization](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#realtime-customization)
     1. [Rate Scaling](https://github.com/jfelchner/ruby-progressbar/wiki/Advanced-Usage#rate-scaling)
