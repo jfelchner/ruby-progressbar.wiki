@@ -1,4 +1,4 @@
-1. [Supported Rubies](https://github.com/jfelchner/ruby-progressbar/wiki#supported-rubies)
+1. [Supported Rubies](https://github.com/jfelchner/ruby-progressbar/wiki/Supported-Rubies)
 1. [Installation](https://github.com/jfelchner/ruby-progressbar/wiki#installation)
 1. [Basic Usage](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage)
   1. [Creation](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#creation)
