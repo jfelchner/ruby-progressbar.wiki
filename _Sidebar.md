@@ -1,5 +1,4 @@
 1. [Supported Rubies](https://github.com/jfelchner/ruby-progressbar/wiki#supported-rubies)
-1. [Why ruby-progressbar?](https://github.com/jfelchner/ruby-progressbar/wiki#its-better-than-the-other-186312-progress-bar-libraries-because)
 1. [Installation](https://github.com/jfelchner/ruby-progressbar/wiki#installation)
 1. [Basic Usage](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage)
   1. [Creation](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#creation)
