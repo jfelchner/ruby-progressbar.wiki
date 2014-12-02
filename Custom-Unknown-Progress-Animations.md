@@ -3,7 +3,7 @@ Following up on [unknown progress](https://github.com/jfelchner/ruby-progressbar
 This item should be an array of strings that represent each step of the animation. The specific step used for a given progress is determined by the current progress of the bar.  For example:
 
 ```ruby
-progressbar = ProgressBar.create(:unknown_progress_animation_steps => ['==>', '>==', '=>='])
+progressbar = ProgressBar.create(:total => nil, :unknown_progress_animation_steps => ['==>', '>==', '=>='])
 ```
 
 Would use element 0 ('==>') for a progress of 1, 4, 7, 10, etc.  It would use element 3 for a progress of 3, 6, 9, 12, etc.
