@@ -30,6 +30,12 @@ Becomes:
 
 Notice that the absolute length doesn't get any longer, the bar just shrinks to fill the remaining space.
 
+One more variant for long tasks with high amount of items:
+```ruby
+ProgressBar.create format: "%a %e %P% Processed: %c from %C"
+```
+    Time: 00:43:54  ETA: 00:37:39 53.84% Processed: 44999 from 83577
+
 ## PAC-MAN
 
 Want to play a game of PAC-MAN while you wait for your progress?
