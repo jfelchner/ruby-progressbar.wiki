@@ -3,7 +3,7 @@
 It's simple to get started:
 
 ```ruby
-ProgressBar.create
+progressbar = ProgressBar.create
 ```
 
 Creates a basic progress bar beginning at `0`, a maximum capacity of `100` and tells it to start.
