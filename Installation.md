@@ -72,3 +72,9 @@ Simply replace the version number with the version you'd like to verify and the 
 * SHA512 - `.sha512`
 * SHA256 - `.sha256`
 * MD5 - `.md5`
+
+### Commit Signing
+
+Of course the checksums only work if it was actually I who added them to the repo, so if you want to be 100% sure that the commit that added the checksums was done by me, all you have to do is look for the "Verified" tag next to the commit.  I sign every one of my commits with my GPG key, including those that add checksums to the repo.
+
+![Verified Commits](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-verified-commits.png)
