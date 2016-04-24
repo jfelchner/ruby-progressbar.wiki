@@ -1,5 +1,7 @@
 1. [Supported Rubies](https://github.com/jfelchner/ruby-progressbar/wiki/Supported-Rubies)
 1. [Installation](https://github.com/jfelchner/ruby-progressbar/wiki/Installation)
+  1. [Gem Signing](https://github.com/jfelchner/ruby-progressbar/wiki/Gem-Signing)
+  1. [Checksums](https://github.com/jfelchner/ruby-progressbar/wiki/Checksums)
 1. [Basic Usage](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage)
   1. [Creation](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#creation)
   1. [Marking Progress](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#marking-progress)
