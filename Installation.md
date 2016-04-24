@@ -65,7 +65,7 @@ curl --silent https://raw.githubusercontent.com/jfelchner/ruby-progressbar/maste
 => 78020988fc8603843747e316edb8fc50481c6842583eab5749e29fbbc9660f54
 ```
 
-Simply replace the version number with the version you'd like to verify.
+Simply replace the version number with the version you'd like to verify and the extension with the algorithm you'd like to verify against.
 
 ### Available Algorithms
 
