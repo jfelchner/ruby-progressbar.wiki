@@ -2,3 +2,4 @@ When mocking time, the concept of when `now` is becomes distorted.  You can imag
 
   * [Timecop](https://github.com/jtrupiano/timecop)
   * [Delorean](https://github.com/bebanjo/delorean)
+  * [ActiveSupport](http://api.rubyonrails.org/classes/ActiveSupport/Testing/TimeHelpers.html)
