@@ -50,3 +50,5 @@ ProgressBar.create( :format         => "%a %b\u{15E7}%i %p%% %t",
 Becomes **PAC-MAN**!
 
     Time: --:--:--       ᗧ･････････････････････････････････････････ 10% Progress
+
+![Pacman Animation](http://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-pacman.gif)
