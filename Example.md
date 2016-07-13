@@ -41,7 +41,7 @@ ProgressBar.create format: "%a %e %P% Processed: %c from %C"
 Want to play a game of PAC-MAN while you wait for your progress?
 
 ```ruby
-ProgressBar.create( :format         => '%a %bᗧ%i %p%% %t',
+ProgressBar.create( :format         => '%a %b\u{15E7}%i %p%% %t',
                     :progress_mark  => ' ',
                     :remainder_mark => '･',
                     :starting_at    => 10)
