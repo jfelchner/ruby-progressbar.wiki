@@ -7,4 +7,4 @@
 
 Animated:
 
-![Changing Progress Animation](http://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-changing-progress.gif)
+![Changing Progress Animation](http://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-changing-progress-2.gif)
