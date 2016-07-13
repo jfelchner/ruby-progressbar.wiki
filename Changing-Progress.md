@@ -4,3 +4,7 @@
 * `#progress -=`: Will allow you to decrement by a relative amount.
 * `#progress=`: Will set the bar's progress to whatever value you would like. _Note: This will likely mess up your estimated time if you're using it._
 * `#total=`: Will change the total number of items being processed by the bar. This can be anything (even nil) but cannot be less than the amount of progress already accumulated by the bar.
+
+Animated:
+
+![Changing Progress Animation](http://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-changing-progress.gif)
