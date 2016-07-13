@@ -21,3 +21,7 @@ Every call to `#increment` will advance the bar by `1`. Therefore:
 Would output an advancing line which would end up here:
 
     Progress: |===================================                                    |
+
+Animated:
+
+![Basic Usage Marking Progress](http://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-basic-usage-marking-progress-2.gif)
