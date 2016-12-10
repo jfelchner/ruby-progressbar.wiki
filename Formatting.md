@@ -13,6 +13,7 @@ The flags you can use in the format string are as follows:
 * `%J`: Percentage complete right-justified to 6 places (eg: ` 82.33`)
 * `%c`: Number of items currently completed
 * `%C`: Total number of items to be completed
+* `%u`: Total number of items to be completed (falls back to `??` if total is unknown)
 * `%B`: The full progress bar including 'incomplete' space (eg: `==========    `)
 * `%b`: Progress bar only (eg: `==========`)
 * `%w`: Bar With Integrated Percentage (eg: `==== 75 ====`)
