@@ -57,3 +57,48 @@ progressbar = ProgressBar.create(output: MyNullOutput)
 ```
 
 `ruby-progressbar` will take care of the rest!
+
+### Overriding `stream`
+
+If you want to implement an `Output` class which actually sends the progressbar somewhere, you'll need to override `stream` and set it to return an `IO`-like object.
+
+#### Example
+
+class MyOutput < ProgressBar::Output
+  alias refresh_with_format_change with_refresh
+
+  # This is REQUIRED for the custom output class to work properly
+  def stream
+    $stdout
+  end
+
+  def clear
+    stream.print clear_string
+    stream.print "\r"
+  end
+
+  def log(message)
+    clear
+    stream.puts "This is a log statement \/ \/ \/"
+    stream.puts message
+
+    refresh(:force => true) unless bar.stopped?
+  end
+
+  def bar_update_string
+    bar.to_s + ' ' + Time.now.iso8601
+  end
+
+  def default_format
+    'This is some custom stuff %w%i'
+  end
+
+  def resolve_format(_format)
+    default_format
+  end
+
+  def eol
+    ''
+  end
+end
+```
