@@ -1,5 +1,7 @@
 The format of the progress bar is extremely easy to customize.  When you create the progress bar and pass the `:format` option, that string will be used to determine what the bar looks like.
 
+**Note:** Most of this information is also exposed via [`to_h`](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash) which is a bit more script-friendly if you need only a single piece or two of information.
+
 The flags you can use in the format string are as follows:
 
 * `%t`: Title
