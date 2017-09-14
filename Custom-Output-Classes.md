@@ -10,7 +10,7 @@ Whatever the case, you now have effectively full control over how the progressba
 
 One of the use cases for a custom outputter is a "null" destination.  In a case like this, the user doesn't ever want to see the progressbar and instead only ever wants to access it via `#to_s`.  A use case might be a CLI program which, when executed, prints the current status of multiple bars (maybe with extra information before or after it) and then exits.  Since by default progressbar prints itself to `stdout` on every update, there would be undesirable output for the above case.
 
-Side Note: There is a builtin output class for just this use case which is officially supported.  See [the wiki article]() for details.
+**Side Note:** There is a builtin output class for just this use case which is officially supported.  See [the wiki article]() for details.
 
 ### How Do We Fix This?
 
