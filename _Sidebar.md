@@ -18,6 +18,7 @@
         1. [Overriding the Length](https://github.com/jfelchner/ruby-progressbar/wiki/Overriding-the-Length)
         1. [Realtime Customization](https://github.com/jfelchner/ruby-progressbar/wiki/Realtime-Customization)
         1. [Rate Scaling](https://github.com/jfelchner/ruby-progressbar/wiki/Rate-Scaling)
+        1. [Output as Hash](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash)
 1. [In The Weeds](https://github.com/jfelchner/ruby-progressbar/wiki/In-the-Weeds)
     1. [Smoothing](https://github.com/jfelchner/ruby-progressbar/wiki/Smoothing)
     1. [Time Mocking Support](https://github.com/jfelchner/ruby-progressbar/wiki/Time-Mocking-Support)
