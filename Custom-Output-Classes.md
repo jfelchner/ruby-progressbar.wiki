@@ -99,7 +99,7 @@ class MyOutput < ProgressBar::Output
   end
 
   def eol
-    ''
+    "\n"
   end
 end
 ```
