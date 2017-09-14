@@ -34,10 +34,12 @@ progressbar = ProgressBar::Base.new(:output         => output,
                                     :rate_scale     => lambda { |rate| rate * 200 },
                                     :throttle_rate  => 12.3)
 
+# Make some progress updates over a period of time
+
 progressbar.to_h
 ```
 
-assuming some sort of progress was made in between creating it and outputting the hash, this would output something like:
+this would output something like:
 
 ```ruby
 {
