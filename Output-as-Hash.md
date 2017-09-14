@@ -37,7 +37,7 @@ progressbar = ProgressBar::Base.new(:output         => output,
 progressbar.to_h
 ```
 
-this would output something like:
+assuming some sort of progress was made in between creating it and outputting the hash, this would output something like:
 
 ```ruby
 {
