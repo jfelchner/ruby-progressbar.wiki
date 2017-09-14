@@ -19,7 +19,7 @@ In order to fix this issue, we can create a custom `Output` class which is a no-
 ```ruby
 require 'ruby-progressbar/output'
 
-class MyNullOutput
+class MyNullOutput < ProgressBar::Output
   alias refresh_with_format_change with_refresh
 
   def clear;        end
