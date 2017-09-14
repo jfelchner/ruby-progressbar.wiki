@@ -64,6 +64,7 @@ If you want to implement an `Output` class which actually sends the progressbar 
 
 #### Example
 
+```ruby
 class MyOutput < ProgressBar::Output
   alias refresh_with_format_change with_refresh
 
