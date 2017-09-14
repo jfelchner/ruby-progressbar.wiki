@@ -28,7 +28,6 @@ Given this input:
 progressbar = ProgressBar::Base.new(:output         => output,
                                     :total          => 33,
                                     :title          => 'My Title',
-                                    :format         => '%t|%B|',
                                     :progress_mark  => 'x',
                                     :remainder_mark => '-',
                                     :length         => 92,
