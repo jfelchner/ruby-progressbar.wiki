@@ -1,6 +1,6 @@
 In various use cases, it's handy to have access to the data that the progressbar has, but without actually printing the bar.  Maybe you want to send the current percentage completed to a file to build some benchmarking metrics or maybe after every completed run you want to clear the bar but print the elapsed time to the screen in a footer of some sort.
 
-As of 1.9 you can do this.  Simply call `to_h` on the progressbar instance and you'll get access to a plethora of information such as:
+In order to do this, simply call `to_h` on the progressbar instance and you'll get access to a plethora of information such as:
 
 * Output Stream IO Object
 * Length of the Bar
