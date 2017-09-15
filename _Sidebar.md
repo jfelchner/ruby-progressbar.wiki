@@ -15,7 +15,7 @@
     1. [Refreshing](https://github.com/jfelchner/ruby-progressbar/wiki/Refreshing)
     1. [Unknown Progress](https://github.com/jfelchner/ruby-progressbar/wiki/Unknown-Progress)
     1. [Logging](https://github.com/jfelchner/ruby-progressbar/wiki/Logging)
-    1. [Enumerable](https://github.com/jfelchner/ruby-progressbar/wiki/Using-Enumerators)
+    1. [Enumerable Extension](https://github.com/jfelchner/ruby-progressbar/wiki/Using-Enumerators)
     1. [Formatting](https://github.com/jfelchner/ruby-progressbar/wiki/Formatting)
         1. [Examples](https://github.com/jfelchner/ruby-progressbar/wiki/Example)
         1. [Overriding the Length](https://github.com/jfelchner/ruby-progressbar/wiki/Overriding-the-Length)
