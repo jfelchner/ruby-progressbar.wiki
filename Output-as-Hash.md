@@ -20,7 +20,7 @@ In order to do this, simply call `to_h` on the progressbar instance and you'll g
 * Whether the bar is stopped
 * Whether the bar is finished
 
-### Example
+## Example
 
 Given this input:
 
