@@ -6,13 +6,13 @@ For example, you might want to log the progressbar to a file with some special l
 
 Whatever the case, you now have effectively full control over how the progressbar is sent to a destination.
 
-### Full Example
+## Full Example
 
 One of the use cases for a custom outputter is a "null" destination.  In a case like this, the user doesn't ever want to see the progressbar and instead only ever wants to access it via `#to_s`.  A use case might be a CLI program which, when executed, prints the current status of multiple bars (maybe with extra information before or after it) and then exits.  Since by default progressbar prints itself to `stdout` on every update, there would be undesirable output for the above case.
 
 **Side Note:** There is a builtin output class for just this use case which is officially supported.  See [the wiki article](https://github.com/jfelchner/ruby-progressbar/wiki/Null-(Blackhole)-Output) for details.
 
-### How Do We Fix This?
+## How Do We Fix This?
 
 In order to fix this issue, we can create a custom `Output` class which is a no-op for all of our base `Output` class' methods.  Here's what that might look like:
 
@@ -58,11 +58,11 @@ progressbar = ProgressBar.create(output: MyNullOutput)
 
 `ruby-progressbar` will take care of the rest!
 
-### Overriding `stream`
+## Overriding `stream`
 
 If you want to implement an `Output` class which actually sends the progressbar somewhere, you'll need to override `stream` and set it to return an `IO`-like object.
 
-#### Example
+### Example
 
 ```ruby
 class MyOutput < ProgressBar::Output
