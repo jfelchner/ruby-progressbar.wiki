@@ -1,6 +1,6 @@
 A long-requested feature has been to add support for `Enumerator`s.  For example if you have an array with a bunch of things that you're processing, to create a bar and auto-increment it after every item is processed.
 
-## Why It's Not Currently Implemented
+## Why Wasn't Previously Implemented
 
 The reason I've been resistant in the past is because monkey-patching core Ruby classes is not something that I'm willing to do.  Even including a file which is not `require`d by default is not acceptable to me because it then steps on the toes of everyone else's libraries.
 
