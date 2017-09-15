@@ -8,12 +8,11 @@ Don't miss out on what all the kids are talking about!  If you want everyone to 
 
 It's Better Than The Other 186,312 Progress Bar Libraries Because...
 --------------------------------
-* It has stood the test of time (2008-today)
+* It has [stood the test of time](https://github.com/jfelchner/ruby-progressbar/wiki/History) (2008-today)
 * Full test suite
-* _**ZERO**_ dependencies
+* [_**ZERO**_ dependencies](https://github.com/jfelchner/ruby-progressbar/blob/master/ruby-progressbar.gemspec)
 * Used by [tons of other open source projects](https://github.com/jfelchner/ruby-progressbar/network/dependents) (which means we find out about bugs quickly)
 * It's pretty [freakin' sweet](https://www.youtube.com/watch?v=On3IoVhf_GM)
-* We have a road map of new features to make it even better
 * And most importantly... our awesome [contributors](https://github.com/jfelchner/ruby-progressbar/graphs/contributors)
 
 Credits
