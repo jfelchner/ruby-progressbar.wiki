@@ -23,7 +23,7 @@ In order to reset the color back to "normal", just use `0`
 
 [The color table](https://en.wikipedia.org/wiki/ANSI_escape_code#cite_ref-15) on the ANSI Escape Codes Wikipedia page shows both the foreground and background color codes for each available color.
 
-Technically you can use not only those 8 colors (and their bright alternates), but also a 256 palette as well as (if your terminal supports it) a 24-bit (16 million colors) palette.  But that is beyond the scope of this article.
+Technically you can use not only those 8 colors (and their bright alternates), but also a 256 palette _and_ (if your terminal supports it) a 24-bit (16 million colors) palette.  But that is beyond the scope of this article.
 
 For more information, you can visit the [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) page on Wikipedia.
 
