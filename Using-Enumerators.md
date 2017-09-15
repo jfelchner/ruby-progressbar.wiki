@@ -2,7 +2,7 @@ A long-requested feature has been to add support for `Enumerator`s.  For example
 
 ## Why Wasn't Previously Implemented
 
-The reason I've been resistant in the past is because monkey-patching core Ruby classes is not something that I'm willing to do.  Even including a file which is not `require`d by default is not acceptable to me because it then steps on the toes of everyone else's libraries.
+The reason I've been resistant in the past is because monkey-patching core Ruby classes is not something that I'm willing to do.  Even including a file which is not `require`d by default is not acceptable to me because once it's manually `require`d, it still steps on the toes of everyone else's libraries.
 
 Fortunately since Ruby 2.0, we have another option.  Refinements.  I'm not a huge fan of these either, but that is a different story.  For this particular `ruby-progressbar` use case however, it quashes all of my qualms that I outlined above and gives my users something that they've been asking for.
 
