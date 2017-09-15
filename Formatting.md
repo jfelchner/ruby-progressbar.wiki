@@ -4,14 +4,14 @@ The format of the progress bar is extremely easy to customize.  When you create 
 
 The flags you can use in the format string are as follows:
 
-### Basic
+## Basic
 
 | Flag | Description |
 | ---- | ----------- |
 | `%t` | Title |
 | `%%` | A literal percent sign `%` |
 
-### Timers
+## Timers
 
 | Flag | Description |
 | ---- | ----------- |
@@ -20,7 +20,7 @@ The flags you can use in the format string are as follows:
 | `%E` | Estimated time (will fall back to `ETA: > 4 Days` when it exceeds `99:00:00`) |
 | `%f` | Force estimated time to be displayed even if it exceeds `99:00:00` |
 
-### Percentage
+## Percentage
 
 | Flag | Description |
 | ---- | ----------- |
@@ -29,7 +29,7 @@ The flags you can use in the format string are as follows:
 | `%j` | Percentage complete right-justified to 3 places (eg: ` 82`) |
 | `%J` | Percentage complete right-justified to 6 places (eg: ` 82.33`) |
 
-### Progress/Items/Total
+## Progress/Items/Total
 
 | Flag | Description |
 | ---- | ----------- |
@@ -37,7 +37,7 @@ The flags you can use in the format string are as follows:
 | `%C` | Total number of items to be completed |
 | `%u` | Total number of items to be completed (falls back to `??` if total is unknown) |
 
-### Bar
+## Bar
 
 | Flag | Description |
 | ---- | ----------- |
@@ -46,12 +46,14 @@ The flags you can use in the format string are as follows:
 | `%w` | Bar With Integrated Percentage (eg: `==== 75 ====`) |
 | `%i` | Display the incomplete space of the bar (this string will only contain whitespace eg: `    `) |
 
-### Rate of Change
+## Rate of Change
 
 | Flag | Description |
 | ---- | ----------- |
 | `%r` | Rate of Progress as a whole number (eg: `13`) |
 | `%R` | Rate of Progress as a decimal number (eg: `13.67`) |
+
+----------------------------------------------------------
 
 All values have an absolute length with the exception of the bar flags (eg `%B`, `%b`, etc) which will occupy any leftover space.
 You can use as many bar flags as you'd like, but if you do weird things, weird things will happen; so be wary.
