@@ -4,10 +4,10 @@
 1. [Installation](https://github.com/jfelchner/ruby-progressbar/wiki/Installation)
     1. [Gem Signing](https://github.com/jfelchner/ruby-progressbar/wiki/Installation#gem-signing)
     1. [Checksums](https://github.com/jfelchner/ruby-progressbar/wiki/Installation#checksums)
-1. [Basic Usage](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage)
+1. [The Basics](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage)
     1. [Creation](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#creation)
     1. [Marking Progress](https://github.com/jfelchner/ruby-progressbar/wiki/Basic-Usage#marking-progress)
-1. Advanced Usage
+1. In-Depth
     1. [Options](https://github.com/jfelchner/ruby-progressbar/wiki/Options)
     1. [Changing Progress](https://github.com/jfelchner/ruby-progressbar/wiki/Changing-Progress)
     1. [Stopping](https://github.com/jfelchner/ruby-progressbar/wiki/Stopping)
