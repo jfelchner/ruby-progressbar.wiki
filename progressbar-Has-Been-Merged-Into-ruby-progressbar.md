@@ -2,11 +2,11 @@ The TL;DR is that, as of version 1.8.2, `ruby-progressbar` and `progressbar`, wh
 
 I can't give enough thanks to [Jose Peleteiro](https://github.com/peleteiro) for giving me ownership of [`progressbar`](https://rubygems.org/gems/progressbar) on Rubygems.  This goes a long way to giving Ruby users a single source for all of their progressbar needs... as well as a single place to focus effort to make it amazing.
 
-### History
+## History
 
 You can view the history of `progressbar` and `ruby-progressbar` [here](https://github.com/jfelchner/ruby-progressbar/wiki/History)
 
-### I Hate You and All You've Done to `progressbar`
+## I Hate You and All You've Done to `progressbar`
 
 Some people have expressed some very... heated opinions regarding how `ruby-progressbar` is architected compared to the pre-1.0 versions of `progressbar`.  And I do understand where they're coming from to a point.
 
