@@ -26,4 +26,4 @@
     1. [Custom Unknown Progress Animations](https://github.com/jfelchner/ruby-progressbar/wiki/Custom-Unknown-Progress-Animations)
     1. [Non-TTY Output](https://github.com/jfelchner/ruby-progressbar/wiki/Non-TTY-Output)
     1. [Custom Output Classes](https://github.com/jfelchner/ruby-progressbar/wiki/Custom-Output-Classes)
-    1. [Null Output Class](https://github.com/jfelchner/ruby-progressbar/wiki/Null-(Blackhole)-Output)
+        1. [Null Output Class](https://github.com/jfelchner/ruby-progressbar/wiki/Null-(Blackhole)-Output)
