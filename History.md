@@ -3,6 +3,8 @@
 
 Back in 2008, when Ruby was just beginning to become popular, a person by the name of [Satoru Takabayashi](http://0xcc.net/) created `ruby-progressbar`.  Back then, the convention for a lot of library names was to put `ruby-` in front of whatever the library's name was.  Hence `ruby-progressbar` instead of `progressbar`.
 
+It was the first and only option for a text progressbar in Ruby.
+
 ### 2009
 
 Around 2009, Jose registered the gem name `progressbar` and (presumably because `ruby-progressbar` wasn't being maintained) forked `ruby-progressbar` to his [progressbar](https://github.com/peleteiro/progressbar) repo and started making improvements on it.
