@@ -1,4 +1,4 @@
-* See `#finish` above.
+_Note: Also see [Stopping the Bar](https://github.com/jfelchner/ruby-progressbar/wiki/Stopping)_
 
 By default, the bar will be finished automatically if the current value ever
 becomes equal to the total.  If you do not want the bar to autofinish, pass
