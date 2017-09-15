@@ -35,5 +35,5 @@ And a special thanks to [Satoru Takabayashi](http://namazu.org/~satoru/) who was
 License
 --------------------------------
 
-ruby-progressbar 1.0 is Copyright &copy; 2011-2018 The Kompanee. It is free software, and may be redistributed under the terms specified in the [LICENSE](https://github.com/jfelchner/ruby-progressbar/blob/master/LICENSE) file.
+ruby-progressbar 1.0 is Copyright &copy; 2011-2018 The Kompanee. It is free software, and may be redistributed under the terms specified in the [LICENSE](https://github.com/jfelchner/ruby-progressbar/blob/master/LICENSE.txt) file.
 ruby-progressbar 0.9.0 is Copyright &copy; 2008 [Satoru Takabayashi](http://namazu.org/~satoru/)
