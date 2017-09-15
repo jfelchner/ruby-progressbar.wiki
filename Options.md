@@ -22,5 +22,5 @@ The following are the list of options you can use:
 | `:output` | `$stdout` | All output will be sent to this object.  Can be any object which responds to `.print` `.flush` `.tty?` `.puts`. |
 | `:smoothing` | `0.1` | See [**Smoothing Out Estimated Time Jitters**](https://github.com/jfelchner/ruby-progressbar/wiki/Smoothing). |
 | `:throttle_rate` | `0.01` | See [**Throttling**](https://github.com/jfelchner/ruby-progressbar/wiki/Throttling). |
-| `:unknown_progress_animation_steps` | `['=---', '-=--', '--=-', '---=']` | See [**Unknown Progress**](https://github.com/jfelchner/ruby-progressbar/wiki/Unknown-Progress) The graphical elements used to cycle when progress is changed but the total amount of items being processed is unknown. |
+| `:unknown_progress_animation_steps` | `['=---', '-=--', '--=-', '---=']` | See [**Unknown Progress**]<br><br>(https://github.com/jfelchner/ruby-progressbar/wiki/Unknown-Progress) The graphical elements used to cycle when progress is changed but the total amount of items being processed is unknown. |
 
