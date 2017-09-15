@@ -27,10 +27,8 @@ class Fibonacci
   def self.generate(quantity = 10)
     sequence = []
 
-    quantity.times.with_progressbar(progress_mark: '+', length: 80) do |index|
+    quantity.times.with_progressbar(progress_mark: '+') do |index|
       sequence << fibonacci(index)
-
-      sleep 0.1
     end
 
     sequence
