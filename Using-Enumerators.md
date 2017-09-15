@@ -1,4 +1,4 @@
-A long-requested feature has been to add support for `Enumerator`s.  For example if you have an array with a bunch of things that you're processing, to create a bar and auto-increment it after every item is processed.
+A long-requested feature has been to add support for `Enumerator`s.  For example if you have an array with a bunch of things that you're processing, people wanted a way to automatically create a bar and auto-increment it after every item is processed.
 
 ## Why Wasn't Previously Implemented
 
