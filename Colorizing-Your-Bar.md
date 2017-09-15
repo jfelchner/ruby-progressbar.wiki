@@ -29,10 +29,10 @@ For more information, you can visit the [ANSI Escape Codes](https://en.wikipedia
 
 ## Using ANSI Codes to Change `ruby-progressbar`'s Colors
 
-Your ANSI color codes can be used inside of your format string just like you would add anything else.  So, for example, if you wanted to make your progressbar blue, you'd do the following (_Hint:_ the foreground code for blue is `34`):
+Your ANSI color codes can be used inside of your format string just like you would add anything else.  So, for example, if you wanted to make your progressbar blue, you'd do the following _(**Hint:** the foreground code for blue is `34`)_:
 
 ```ruby
-progressbar = ProgressBar.create(format: "\e[1;34m%t: |%B|\e[0m")
+progressbar = ProgressBar.create(format: "\e[0;34m%t: |%B|\e[0m")
 
 100.times { progressbar.increment; sleep 0.1 }
 ```
