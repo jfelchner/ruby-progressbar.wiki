@@ -1,5 +1,5 @@
 1. [History](https://github.com/jfelchner/ruby-progressbar/wiki/History)
-    1. [progressbar vs ruby-progressbar](https://github.com/jfelchner/ruby-progressbar/wiki/progressbar-Has-Been-Merged-Into-ruby-progressbar)
+    1. [progressbar vs<br>ruby-progressbar](https://github.com/jfelchner/ruby-progressbar/wiki/progressbar-Has-Been-Merged-Into-ruby-progressbar)
 1. [Supported Rubies](https://github.com/jfelchner/ruby-progressbar/wiki/Supported-Rubies)
 1. [Installation](https://github.com/jfelchner/ruby-progressbar/wiki/Installation)
     1. [Gem Signing](https://github.com/jfelchner/ruby-progressbar/wiki/Installation#gem-signing)
