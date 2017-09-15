@@ -17,6 +17,7 @@
     1. [Logging](https://github.com/jfelchner/ruby-progressbar/wiki/Logging)
     1. [Formatting](https://github.com/jfelchner/ruby-progressbar/wiki/Formatting)
         1. [Examples](https://github.com/jfelchner/ruby-progressbar/wiki/Example)
+        1. [Colorizing](https://github.com/jfelchner/ruby-progressbar/wiki/Colorizing-Your-Bar)
         1. [Overriding the Length](https://github.com/jfelchner/ruby-progressbar/wiki/Overriding-the-Length)
         1. [Realtime Customization](https://github.com/jfelchner/ruby-progressbar/wiki/Realtime-Customization)
         1. [Rate Scaling](https://github.com/jfelchner/ruby-progressbar/wiki/Rate-Scaling)
