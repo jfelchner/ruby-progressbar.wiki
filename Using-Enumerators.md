@@ -12,7 +12,7 @@ If you want to add `Enumerator` support to your project, all you have to do is i
 
 Once you've done that, you can use `with_progressbar` on any `Enumerator` object.
 
-### Class Example
+### Example
 
 ```ruby
 class MyClass
@@ -27,19 +27,5 @@ class MyClass
       # Do process-y stuff
     end
   end
-end
-```
-
-### Script Example
-
-```ruby
-#!/usr/local/bin/ruby
-
-using ProgressBar::Refinements::Enumerator
-
-@files = files
-
-@files.with_progressbar do |file|
-  # Do process-y stuff
 end
 ```
