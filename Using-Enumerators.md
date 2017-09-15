@@ -12,20 +12,42 @@ If you want to add `Enumerator` support to your project, all you have to do is i
 
 Once you've done that, you can use `with_progressbar` on any `Enumerator` object.
 
+## Customizing the Enumerated Bar
+
+You can pass a hash to `with_progressbar`.  It accepts any options that `ProgressBar.create` accepts.  The only option you cannot set is (obviously) `total` and `starting_at`, since you must start at `0` and `total` comes from the size of the `Enumerator` you're calling `with_progressbar` on.
+
 ### Example
 
+_**Note:**_ this is not meant to be an efficient implementation of Fibonacci. 😉
+
 ```ruby
-class MyClass
+class Fibonacci
   using ProgressBar::Refinements::Enumerator
 
-  def initialize(files = [])
-    @files = files
+  def self.generate(quantity = 10)
+    sequence = []
+
+    quantity.times.with_progressbar(progress_mark: '+', length: 80) do |index|
+      sequence << fibonacci(index)
+
+      sleep 0.1
+    end
+
+    sequence
   end
 
-  def process
-    @files.with_progressbar do |file|
-      # Do process-y stuff
-    end
+  private
+
+  def self.fibonacci(position)
+    return position if ( 0..1 ).include?(position)
+
+    fibonacci(position - 1) + fibonacci(position - 2)
   end
 end
 ```
+
+### Output
+
+This is what the output of calling the above script would produce:
+
+![enumerator-fibonacci-generation](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-enumerator-fibonacci.gif)
