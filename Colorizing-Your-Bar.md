@@ -44,7 +44,7 @@ You'll see something like this:
 What about if you only wanted to colorize the bar?
 
 ```ruby
-progressbar = ProgressBar.create(format: "%t: |\e[1;34m%B\e[0m|", length: 80)
+progressbar = ProgressBar.create(format: "%t: |\e[0;34m%B\e[0m|", length: 80)
 
 100.times { progressbar.increment; sleep 0.1 }
 ```
