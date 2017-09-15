@@ -7,7 +7,7 @@ It was the first and only option for a text progressbar in Ruby.
 
 ### 2009
 
-Around 2009, Jose registered the gem name `progressbar` and (presumably because `ruby-progressbar` wasn't being maintained) forked `ruby-progressbar` to his [progressbar](https://github.com/peleteiro/progressbar) repo and started making improvements on it.
+Around 2009, [Jose Peleteiro](https://github.com/peleteiro) registered the gem name `progressbar` and (presumably because `ruby-progressbar` wasn't being maintained) forked `ruby-progressbar` to his [progressbar](https://github.com/peleteiro/progressbar) repo and started making improvements on it.
 
 Also around this time [Natalie Weizenbaum](https://github.com/nex3) got in touch with Satoru and together they added `ruby-progressbar` to Github.
 
