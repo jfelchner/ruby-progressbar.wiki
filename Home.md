@@ -4,7 +4,7 @@ The **ultimate** text progress bar library for Ruby!  It'll **SMASH YOU OVER THE
 
 Don't miss out on what all the kids are talking about!  If you want everyone to know that your gem or app can survive _in the cage_ then YOU WANT **RUBY-PROGRESSBAR**!
 
-&nbsp;
+<br><br><br>
 
 It's Better Than The Other 186,312 Progress Bar Libraries Because...
 --------------------------------
