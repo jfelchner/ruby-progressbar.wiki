@@ -48,6 +48,6 @@ end
 
 ### Output
 
-This is what the output of calling the above script would produce:
+This is what the output of calling the above script would produce (as with the other examples, I added `sleep` in so that you can actually see the progress happening):
 
 ![enumerator-fibonacci-generation](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-enumerator-fibonacci.gif)
