@@ -21,7 +21,17 @@ I reached out to Natalie to see if she was interested in giving up ownership of 
 
 ### 2011
 
-I actually sat on `ruby-progressbar` for about a year before [starting the refactoring in earnest](https://github.com/jfelchner/ruby-progressbar/commit/322a07ffc9177e92da17da5565ba8d0c795fe4b9).  My plan was to completely overhaul how the progressbar behaved and add features that (at the time) no other progressbar library was doing.  In addition to this, it was going to be fully tested, be part of an automated build pipeline, was going to follow strict SemVer and I was going to do my very best to make sure that it was never going to require a major version bump (breaking change) as well as to support Ruby 1.8.7 for the foreseeable future.
+I actually sat on `ruby-progressbar` for about a year before [starting the refactoring in earnest](https://github.com/jfelchner/ruby-progressbar/commit/322a07ffc9177e92da17da5565ba8d0c795fe4b9).
+
+My plan was to:
+
+* completely overhaul how the progressbar was architected (the behavior would be similar, but the architecture would be much more modular)
+* add features that (at the time) no other progressbar library was doing
+* be fully tested
+* be part of an automated build pipeline
+* follow strict SemVer
+* do my very best to make sure that it was never going to require a major version bump (breaking change)
+* support Ruby 1.8.7 for the foreseeable future.
 
 During this time Jose Peleteiro was making minor changes to `progressbar`, but for the most part he considered the gem feature complete and wasn't adding new functionality.
 
