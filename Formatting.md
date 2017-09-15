@@ -2,6 +2,10 @@ The format of the progress bar is extremely easy to customize.  When you create 
 
 **Note:** Most of this information is also exposed via [`to_h`](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash) which is a bit more script-friendly if you need only a single piece or two of information.
 
+All values have an absolute length with the exception of the [bar flags]() which will occupy any leftover space.
+
+You can use as many bar flags as you'd like, but if you do weird things, weird things will happen; so be wary.
+
 The flags you can use in the format string are as follows:
 
 ## Basic
@@ -52,8 +56,3 @@ The flags you can use in the format string are as follows:
 | ---- | ----------- |
 | `%r` | Rate of Progress as a whole number (eg: `13`) |
 | `%R` | Rate of Progress as a decimal number (eg: `13.67`) |
-
-----------------------------------------------------------
-
-All values have an absolute length with the exception of the bar flags (eg `%B`, `%b`, etc) which will occupy any leftover space.
-You can use as many bar flags as you'd like, but if you do weird things, weird things will happen; so be wary.
