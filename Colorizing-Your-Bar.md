@@ -75,4 +75,4 @@ end
 
 This output would look like this:
 
-![simulated-colorized-error](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-simulate-colorized-error.gif)
+![simulated-colorized-error](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-simulated-colorized-error.gif)
