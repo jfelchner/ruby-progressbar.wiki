@@ -17,7 +17,7 @@ Throughout 2010, Jose continued maintaining `progressbar` and released new versi
 
 Around this time I was becoming a burgeoning Ruby developer and I was looking for a simple project to maintain to help me learn the ropes and get my name out there.  I came across `ruby-progressbar` because that was what [`fuubar`](https://github.com/thekompanee/fuubar) was using.  At the time it was created and maintained by [Jeff Kreeftmeijer](https://github.com/jeffkreeftmeijer).  I've since take over responsibilities for that as well, but that's another story. 😄
 
-I reached out to both Natalie to see if she was interested in giving up ownership of `ruby-progressbar`.  She said she was and transferred the repo over to me.  I also reached out to Jose to see if he was interested in the same deal (even back then I'd wanted to merge them) but he wasn't interested at the time.
+I reached out to Natalie to see if she was interested in giving up ownership of `ruby-progressbar`.  She said she was and transferred the repo over to me.  I also reached out to Jose to see if he was interested in the same deal (even back then I'd wanted to merge them) but he wasn't interested at the time.
 
 ### 2011
 
