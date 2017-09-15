@@ -53,7 +53,7 @@ Now you'll see something like this:
 
 ![blue-progressbar-animation-with-only-bar-colorized](https://kompanee-public-assets.s3.amazonaws.com/readmes/ruby-progressbar-only-bar-colorized.gif)
 
-And because you can change the format for your bar at any time, you can change the color of your bar at any time.
+And because you can change the format for your bar at any time, you can change the _color_ of your bar at any time.
 
 ## Example
 
