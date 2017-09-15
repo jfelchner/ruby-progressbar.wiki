@@ -10,49 +10,49 @@ The flags you can use in the format string are as follows:
 
 ## Basic
 
-| Flag | Description |
-| ---- | ----------- |
-| `%t` | Title |
-| `%%` | A literal percent sign `%` |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%t` | Title | `Progress` |
+| `%%` | A literal percent sign `%` | `%` |
 
 ## Timers
 
-| Flag | Description |
-| ---- | ----------- |
-| `%a` | Elapsed (absolute) time |
-| `%e` | Estimated time (will fall back to `ETA: ??:??:??` when it exceeds `99:00:00`) |
-| `%E` | Estimated time (will fall back to `ETA: > 4 Days` when it exceeds `99:00:00`) |
-| `%f` | Force estimated time to be displayed even if it exceeds `99:00:00` |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%a` | Elapsed (absolute) time | `12:01:59` |
+| `%e` | Estimated time (will fall back to `ETA: ??:??:??` when it exceeds `99:00:00`) | `ETA: 21:12:39` |
+| `%E` | Estimated time (will fall back to `ETA: > 4 Days` when it exceeds `99:00:00`) | `ETA: 21:12:39` |
+| `%f` | Force estimated time to be displayed even if it exceeds `99:00:00` | `ETA: 91:12:39` |
 
 ## Percentage
 
-| Flag | Description |
-| ---- | ----------- |
-| `%p` | Percentage complete represented as a whole number (eg: `82`) |
-| `%P` | Percentage complete represented as a decimal number (eg: `82.33`) |
-| `%j` | Percentage complete right-justified to 3 places (eg: ` 82`) |
-| `%J` | Percentage complete right-justified to 6 places (eg: ` 82.33`) |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%p` | Percentage complete represented as a whole number | `82` |
+| `%P` | Percentage complete represented as a decimal number | `82.33` |
+| `%j` | Like `%p` but right-justified to 3 places | |
+| `%J` | Like `%P` but right-justified to 6 places | |
 
 ## Progress/Items/Total
 
-| Flag | Description |
-| ---- | ----------- |
-| `%c` | Number of items currently completed |
-| `%C` | Total number of items to be completed |
-| `%u` | Total number of items to be completed (falls back to `??` if total is unknown) |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%c` | Number of items currently completed | `12` |
+| `%C` | Total number of items to be completed | `100` |
+| `%u` | Like `%C` but falls back to `??` if total is unknown) | `??` |
 
 ## Bar
 
-| Flag | Description |
-| ---- | ----------- |
-| `%B` | The full progress bar including 'incomplete' space (eg: `==========    `) |
-| `%b` | Progress bar only (eg: `==========`) |
-| `%w` | Bar With Integrated Percentage (eg: `==== 75 ====`) |
-| `%i` | Display the incomplete space of the bar (this string will only contain whitespace eg: `    `) |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%B` | The full progress bar including 'incomplete' space | `==========    ` |
+| `%b` | Progress bar only | `==========` |
+| `%w` | Bar With Integrated Percentage | `==== 75 ====` |
+| `%i` | Display the incomplete space of the bar (by default this string will only contain whitespace) | N/A |
 
 ## Rate of Change
 
-| Flag | Description |
-| ---- | ----------- |
-| `%r` | Rate of Progress as a whole number (eg: `13`) |
-| `%R` | Rate of Progress as a decimal number (eg: `13.67`) |
+| Flag | Description | Example |
+| ---- | ----------- | ------- |
+| `%r` | Rate of Progress as a whole number | `13` |
+| `%R` | Rate of Progress as a decimal number | `13.67` |
