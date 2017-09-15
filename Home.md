@@ -27,7 +27,7 @@ The names and logos for The Kompanee are trademarks of The Kompanee, Ltd.
 Thanks
 --------------------------------
 
-Thanks to [@nex3](https://github.com/nex3) for giving us contributor access to the initial repo.
+Thanks to [Natalie Weizenbaum](https://github.com/nex3) for giving us contributor access to the initial repo.
 Thanks to Hiroyuki Iwatsuki for giving us access to the gem on [rubygems.org](http://rubygems.org) to allow us to push our new versions.
 
 And a special thanks to [Satoru Takabayashi](http://namazu.org/~satoru/) who was the original author of the `progressbar` gem and who inspired us to do this rewrite.  As well as to [Jose Peleteiro](https://github.com/peleteiro) for access to the `progressbar` gem. :heartbeat: 
