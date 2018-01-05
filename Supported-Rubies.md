@@ -5,5 +5,7 @@
 * MRI Ruby 2.1.x
 * MRI Ruby 2.2.x
 * MRI Ruby 2.3.x
+* MRI Ruby 2.4.x
+* MRI Ruby 2.5.x
 * JRuby (in 1.8 compat mode)
 * JRuby (in 1.9 compat mode)
