@@ -47,6 +47,7 @@ The flags you can use in the format string are as follows:
 | ---- | ----------- | ------- |
 | `%B` | The full progress bar including 'incomplete' space | `==========    ` |
 | `%b` | Progress bar only | `==========` |
+| `%W` | The full progress bar With integrated percentage including 'incomplete' space | `==== 75 ====` |
 | `%w` | Bar With Integrated Percentage | `==== 75 ====` |
 | `%i` | Display the incomplete space of the bar (by default this string will only contain whitespace) | N/A |
 
