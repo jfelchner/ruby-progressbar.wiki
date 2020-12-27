@@ -1,6 +1,11 @@
-The format of the progress bar is extremely easy to customize.  When you create the progress bar and pass the `:format` option, that string will be used to determine what the bar looks like.
+The format of the progress bar is extremely easy to customize.  You can do it one of two ways:
 
-**Note:** Most of this information is also exposed via [`to_h`](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash) which is a bit more script-friendly if you need only a single piece or two of information.
+1. When you create the progress bar and pass the `:format` option
+2. By setting the `RUBY_PROGRESS_BAR_FORMAT` environment variable
+
+**Note 1:** Explicitly passing `:format` will override the environment variable.
+
+**Note 2:** Most of this information is also exposed via [`to_h`](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash) which is a bit more script-friendly if you need only a single piece or two of information.
 
 All values have an absolute length with the exception of the [bar flags](https://github.com/jfelchner/ruby-progressbar/wiki/Formatting#bar) which will occupy any leftover space.
 
