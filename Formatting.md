@@ -27,6 +27,7 @@ The flags you can use in the format string are as follows:
 | `%a` | Elapsed (absolute) time | `12:01:59` |
 | `%e` | Estimated time (will fall back to `ETA: ??:??:??` when it exceeds `99:00:00`) | `ETA: 21:12:39` |
 | `%E` | Estimated time (will fall back to `ETA: > 4 Days` when it exceeds `99:00:00`) | `ETA: 21:12:39` |
+| `%l` | Estimated wall clock completion time | `16:58:32` |
 | `%f` | Force estimated time to be displayed even if it exceeds `99:00:00` | `ETA: 91:12:39` |
 
 ## Percentage
