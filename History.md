@@ -62,3 +62,41 @@ In 2016 there was a vulnerability that was an issue for gems which had dashes in
 I also reached back out to Jose because he had posted that he was looking for an alternate maintainer for `progressbar`.  Obviously I jumped at the opportunity and put plans together to merge the two gems.
 
 So today we now have two of the most popular progressbar libraries under the same roof and we get all the benefits that brings.
+
+## 2017
+
+Added the `%u` format flag which shows `??` if the total is unknown.
+
+There was a major overhaul of how the output stream was handled.  I added the ability to have modular output classes for varying situation.  Primarily this consisted of a "TTY" and "non-TTY" version, but I also added a "null output" which displays nothing, and also allowed users to pass in their own custom output objects so that they could (for example) output to a different location like a log file.
+
+Additionally, I added a hash output to display the full running information about the bar which could be consumed by a script to change behavior based on that information.
+
+Lastly, thanks to a user contribution, we added an Enumerator refinement which allows users to create a progress bar and automatically increment it as the enumerator loops over its items.
+
+## 2018
+
+Not a lot happened in 2018.  Primarily I just added the `%W` format flag to represent the complete bar with an integrated percentage.
+
+## 2019
+
+Again, a pretty slow year and only did general maintenance, test fixes, and CI updates.
+
+## 2020
+
+The big update in 2020 was converting CI over to Github actions which ended up being much more stable and easy to work with than Travis or CircleCI.
+
+Another addition was adding the `RUBY_PROGRESS_BAR_FORMAT` environment variable which allows users to set the format even if they don't have access to the underlying code.  In this way if you wanted to, for example, change how the Rubocop progress bar looked, you could set the environment variable before running Rubocop and it would behave as you expect.
+
+## 2021
+
+A slow year and no user requests or updates.
+
+## 2022
+
+I missed my end of year maintenance and so all of it got pushed into the first part of 2023.
+
+## 2023
+
+Huge changes for `ruby-progressbar` this year.  For starters, the refinement was completely refactored so that (hopefully) it does the exact same behavior but is _drastically_ simpler.  On top of that we now allow access to the bar as the block is executing so that if, for example, one wanted to log to the screen in the middle of the block, they can now do that.  This was done with backwards compatibilty in mind.
+
+But the biggest change in 2023 was converting the smoothing calculator into a larger concept called a "Projector".  Projectors are used to estimate the amount of time each future item will take to complete in the bar.  After this change we now have the ability to change the strategy used for the bar to make that estimate.  This was also done in a backwards compatible way.
