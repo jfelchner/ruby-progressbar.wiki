@@ -24,7 +24,7 @@
         1. [Colorizing](https://github.com/jfelchner/ruby-progressbar/wiki/Colorizing-Your-Bar)
         1. [Output as Hash](https://github.com/jfelchner/ruby-progressbar/wiki/Output-as-Hash)
 1. [In The Weeds](https://github.com/jfelchner/ruby-progressbar/wiki/In-the-Weeds)
-    1. [Smoothing](https://github.com/jfelchner/ruby-progressbar/wiki/Smoothing)
+    1. [Projectors](https://github.com/jfelchner/ruby-progressbar/wiki/Projectors)
     1. [Time Mocking Support](https://github.com/jfelchner/ruby-progressbar/wiki/Time-Mocking-Support)
     1. [Throttling](https://github.com/jfelchner/ruby-progressbar/wiki/Throttling)
     1. [Custom Unknown Progress Animations](https://github.com/jfelchner/ruby-progressbar/wiki/Custom-Unknown-Progress-Animations)
